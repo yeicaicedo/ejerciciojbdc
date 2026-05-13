@@ -9,5 +9,26 @@ package modelo;
  * @author USUARIO
  */
 public class Cancha {
-    
+
+    private String nombre;
+    private String deporte;
+    private int capacidad;
+
+    public Cancha(String nombre, String deporte, int capacidad) {
+        this.nombre = nombre;
+        this.deporte = deporte;
+        this.capacidad = capacidad;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public String getDeporte() {
+        return deporte;
+    }
+
+    public int getCapacidad() {
+        return capacidad;
+    }
 }
